@@ -1,19 +1,20 @@
-# Credit Score Classification in R
+# Credit Score Classification Pipeline in R
 
-An R data science pipeline for cleaning, preprocessing, visualizing, and classifying credit score data.
+End-to-end data cleaning, exploratory data analysis (EDA), and multi-model credit score classification pipeline built in R.
 
-## Key Features
-- Data cleaning, missing value imputation, and outlier handling
-- Feature engineering and exploratory data visualization
-- Credit score classification modeling in `R_Script.R`
-
-## Project Structure
-- `R_Script.R` — End-to-end data analysis and modeling script
-- `my_data.xlsx` — Credit score dataset
-- `Dataset Description.txt` — Feature dictionary
+## Technical Implementation (`R_Script.R`)
+- **Data Cleaning & Feature Engineering:** Customer-level grouping, missing value imputation, outlier handling, and string normalization (`dplyr`, `tidyr`, `stringr`, `na.tools`).
+- **Exploratory Data Analysis:** Automated profiling and correlation analysis (`DataExplorer`, `corrplot`, `ggplot2`).
+- **Classification Models Benchmarked:**
+  - Random Forest (`randomForest`)
+  - XGBoost (`xgboost`)
+  - Support Vector Machine (`e1071`)
+  - k-Nearest Neighbors (`class`)
+  - Decision Trees (`rpart`, `rpart.plot`)
+  - Model training and evaluation via `caret`.
 
 ## Tech Stack
-- R
+- R, tidyverse, caret, xgboost, randomForest, e1071, ggplot2
 
 ## Team
-Developed collaboratively by Group 15.
+Mohammadomar Hashemi, Abu Hurrairah, Jawitur Rahman Mohd Sultan, Yehia Rasheed Yehia Al Haddad (Group 15).
