@@ -1,11 +1,19 @@
 # Credit Score Classification in R
 
-R script for data cleaning, preprocessing, exploratory visualization, and credit score classification modeling, developed for Programming for Data Analysis (Group 15).
+An R data science pipeline for cleaning, preprocessing, visualizing, and classifying credit score data.
 
-## Contents
-- `R_Script.R` — R script for preprocessing, feature engineering, visualization, and classification models.
-- `my_data.xlsx` — Dataset used for analysis.
-- `Dataset Description.txt` — Feature and dataset documentation.
+## Key Features
+- Data cleaning, missing value imputation, and outlier handling
+- Feature engineering and exploratory data visualization
+- Credit score classification modeling in `R_Script.R`
 
-## Credits
-Developed as a group project (Group 15) for the Programming for Data Analysis module.
+## Project Structure
+- `R_Script.R` — End-to-end data analysis and modeling script
+- `my_data.xlsx` — Credit score dataset
+- `Dataset Description.txt` — Feature dictionary
+
+## Tech Stack
+- R
+
+## Team
+Developed collaboratively by Group 15.
