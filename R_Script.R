@@ -1,9 +1,9 @@
 #-----------------------------
-# Goup members names and Tpnums
-# Mohammadomar Hashemi, TP074353
-# Abu Hurrairah, TP073259
-# JAWITUR RAHMAN MOHD SULTAN, TP068115 
-# Yehia Rasheed Yehia Al Haddad, TP072510
+# Team members
+# Mohammadomar Hashemi
+# Abu Hurrairah
+# JAWITUR RAHMAN MOHD SULTAN 
+# Yehia Rasheed Yehia Al Haddad
 
 
 
